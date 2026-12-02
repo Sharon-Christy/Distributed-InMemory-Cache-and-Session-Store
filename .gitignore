@@ -15,4 +15,5 @@ target/
 
 # Temporary files
 *.class
-*.tmp
+*.tmpsrc/main/java/com/sharon/distributedcache/DashboardServer_backup.java.txt
+DashboardServer_backup.java.txt
