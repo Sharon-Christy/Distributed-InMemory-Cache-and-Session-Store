@@ -1,0 +1,18 @@
+# Maven build files
+target/
+
+# SQLite database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# Temporary files
+*.class
+*.tmp
